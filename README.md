@@ -13,10 +13,11 @@ During busy shifts and on-call duties, residents routinely rely on scattered spr
 - **Standardized Calculations:** Pure functions for common bedside metrics (e.g., gestational age dating, biometric percentiles, unit conversions, dosage checks).
 - **Protocol Formatting:** Lightweight parsers to convert plain-text checklists into structured clinical notes.
 - **Local-First:** Runs entirely locally in the browser or CLI — no patient data ever leaves the device.
-- **Zero Dependencies:** Clean, auditable TypeScript/Python modules designed for easy review by both developers and clinicians.
+- **Zero Dependencies:** Clean, auditable Python modules designed for easy review by both developers and clinicians.
 
 ## Quick Start
 
 ```bash
 git clone [https://github.com/lucascrazover-cmd/clinical-helpers.git](https://github.com/lucascrazover-cmd/clinical-helpers.git)
 cd clinical-helpers
+python gestational_age.py
