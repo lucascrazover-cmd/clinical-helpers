@@ -18,6 +18,6 @@ During busy shifts and on-call duties, residents routinely rely on scattered spr
 ## Quick Start
 
 ```bash
-git clone https://github.com/lucascrazover-cmd/clinical-helpers.git(https://github.com/lucascrazover-cmd/clinical-helpers.git)
+git clone https://github.com/lucascrazover-cmd/clinical-helpers.git
 cd clinical-helpers
 python gestational_age.py
